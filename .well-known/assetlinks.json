@@ -1,1 +1,1 @@
-[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"com.qingji.bookkeeping","sha256_cert_fingerprints":["da5be7db0c7b9862c89c7cfa79d6271917a7989c94fba0a9dbd15fd09c945bd6"]}}]
+[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"com.qingji.bookkeeping","sha256_cert_fingerprints":["DA:5B:E7:DB:0C:7B:98:62:C8:9C:7C:FA:79:D6:27:19:17:A7:98:9C:94:FB:A0:A9:DB:D1:5F:D0:9C:94:5B:D6"]}}]
